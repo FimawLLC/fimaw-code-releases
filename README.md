@@ -1,60 +1,40 @@
-# Fimaw Code — Official Releases & Guides
+# Fimaw Code — Official Releases & Documentation
 
-Official public releases, installation instructions, and platform links for **Fimaw Code** (Desktop App & Terminal CLI).
+Arabic-first desktop coding agent and standalone CLI built by **Fimaw LLC**.
 
-- **Platform:** https://code.fimaw.com
-- **Pricing:** https://code.fimaw.com/pricing
-- **Downloads:** https://code.fimaw.com/download
-- **Documentation:** https://code.fimaw.com/docs
-- **Help Center:** https://code.fimaw.com/help
-- **Support:** https://code.fimaw.com/support
-- **Track a Request:** https://code.fimaw.com/support/track
-- **Contact:** https://code.fimaw.com/contact
-- **Closed Beta:** https://code.fimaw.com/beta
-- **Status:** https://code.fimaw.com/status
-
-## Current Release Status
-
-> **Pre-launch notice:** No public signed installer or standalone CLI binary from the current core has been published here yet. Older pre-rewrite builds are intentionally removed so visitors never download an outdated version.
-
-Once the first verified build is published, this repository will carry:
-- Signed Desktop builds (Linux `AppImage` / `deb`, Windows NSIS installer, macOS `DMG` when available)
-- Standalone Terminal CLI binaries (`fimaw` / `fimawcode`)
-- Published `SHA-256` checksums and honest release notes for every artifact
-
-### CLI Installer Endpoints (active once a CLI release is published)
-
-Linux / macOS:
-```sh
-curl -fsSL https://code.fimaw.com/cli/install.sh | sh
-```
-
-Windows PowerShell:
-```powershell
-irm https://code.fimaw.com/cli/install.ps1 | iex
-```
+- Platform & account portal: https://code.fimaw.com
+- Direct downloads page: https://code.fimaw.com/download
+- Documentation & help center: https://code.fimaw.com/docs
+- Support & tracking: https://code.fimaw.com/support
 
 ---
 
-# Fimaw Code — الإصدارات الرسمية وأدلة الاستخدام
+## Latest Releases
 
-المستودع العام الرسمي لإصدارات **Fimaw Code** (تطبيق سطح المكتب والطرفية CLI) وتعليمات التثبيت.
+### 1. Desktop Application — `v3.18.56` (Windows x64)
+| Artifact | Platform | Size | SHA-256 |
+| --- | --- | --- | --- |
+| `fimawcode-3.18.56-win-x64.exe` | Windows x64 (NSIS installer) | 191.1 MiB | `7bf49b00afc966fe1b39f3cda556b6cd335c34530b0f7df01ffd9ce29e39b9fc` |
 
-- **المنصة:** https://code.fimaw.com
-- **الأسعار:** https://code.fimaw.com/pricing
-- **التحميل:** https://code.fimaw.com/download
-- **الوثائق:** https://code.fimaw.com/docs
-- **مركز المساعدة:** https://code.fimaw.com/help
-- **الدعم:** https://code.fimaw.com/support
-- **تتبّع طلب:** https://code.fimaw.com/support/track
-- **تواصل معنا:** https://code.fimaw.com/contact
-- **البيتا المغلقة:** https://code.fimaw.com/beta
-- **حالة المنصة:** https://code.fimaw.com/status
+- Direct platform download: https://code.fimaw.com/releases/fimawcode-3.18.56-win-x64.exe
+- Auto-updater feed: https://code.fimaw.com/desktop/latest.yml
+- **Signing status:** Early unsigned v1 Windows installer (`v3.18.56`). Always verify the `SHA-256` checksum before launching.
 
-## حالة الإصدارات الحالية
+### 2. Standalone CLI — `cli-v0.17.1` (Windows x64 & Linux x64)
+| Artifact | Platform | Size | SHA-256 |
+| --- | --- | --- | --- |
+| `fimawcode-windows-x64.exe` | Windows x64 (SEA) | 226.7 MiB | `fd291d18caabbf8d6eaa4c39d6dc1795cf4aca04af1c47b25fa4aab785daa0c6` |
+| `fimawcode-linux-x64` | Linux x64 (SEA, GLIBC 2.34+) | 267.9 MiB | `ef2635d6f4105b7dadd15a0cb0ec0bf728bb5182b223ac762f7223eff0c49738` |
 
-> **إشعار ما قبل الإطلاق:** لم يُنشر بعد أي مثبّت موقّع لتطبيق سطح المكتب أو ثنائي مستقل للطرفية من النواة الحالية. سيتم نشر ملفات التثبيت وبصمات `SHA-256` وملاحظات الإصدار الصادقة هنا فور اجتياز بوابات التحقق.
+**Quick install (with automatic SHA-256 verification):**
 
-## Security / الأمان
+- **Windows (PowerShell):**
+  ```powershell
+  irm https://code.fimaw.com/cli/install.ps1 | iex
+  ```
+- **Linux (shell):**
+  ```sh
+  curl -fsSL https://code.fimaw.com/cli/install.sh | sh
+  ```
 
-Report security issues via https://code.fimaw.com/security/report (never open public issues with vulnerabilities or credentials).
+See [INSTALL.md](./INSTALL.md), [CHANGELOG.md](./CHANGELOG.md), and [CHECKSUMS.txt](./CHECKSUMS.txt) for step-by-step instructions and Arabic quickstart guidance.
