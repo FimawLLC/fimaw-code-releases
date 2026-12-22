@@ -11,15 +11,15 @@ Arabic-first desktop coding agent and standalone CLI built by **Fimaw LLC**.
 
 ## Latest Releases
 
-### 1. Desktop Application — `v3.18.57` (Windows x64)
+### 1. Desktop Application — `v3.18.58` (Windows x64)
 | Artifact | Platform | Size | SHA-256 |
 | --- | --- | --- | --- |
-| `fimawcode-3.18.57-win-x64.exe` | Windows x64 (NSIS installer) | 193.2 MiB | `c37d8452da84234a094e483a512372bfda6c13770e700cc0c0b6ef10f1418652` |
+| `fimawcode-3.18.58-win-x64.exe` | Windows x64 (NSIS installer) | 193.3 MiB | `7ae91e35bff396b3d2b7c375fdaba55368a7123f68882df7ea26aad8491c3ef1` |
 
-- Direct platform download: https://code.fimaw.com/releases/fimawcode-3.18.57-win-x64.exe
+- Direct platform download: https://code.fimaw.com/releases/fimawcode-3.18.58-win-x64.exe
 - Auto-updater feed: https://code.fimaw.com/desktop/latest.yml
 - **Highlights:** Hybrid WhatsApp multi-account linking (QR Linked Devices + Official Meta Cloud API Relay), WhatsApp Group collaboration (`/enable`, `@mention`/quoted routing, team allowlist & manager role controls).
-- **Signing status:** Early unsigned v1 Windows installer (`v3.18.57`). Always verify the `SHA-256` checksum before launching.
+- **Signing status:** Early unsigned v1 Windows installer (`v3.18.58`). Always verify the `SHA-256` checksum before launching.
 
 ### 2. Standalone CLI — `cli-v0.17.1` (Windows x64 & Linux x64)
 | Artifact | Platform | Size | SHA-256 |

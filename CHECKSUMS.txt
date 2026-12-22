@@ -1,5 +1,3 @@
-c37d8452da84234a094e483a512372bfda6c13770e700cc0c0b6ef10f1418652  fimawcode-3.18.57-win-x64.exe
-50af656b92aff6b6f93a57e92542224a3ef6cdabd3d4d77aca23f10c73e7dc94  fimawcode-3.18.57-win-x64.exe.blockmap
-ad901140d89db0cdadbd2246fe5e801a86e2fa15767e39d11bb3569213b2df07  latest.yml
-fd291d18caabbf8d6eaa4c39d6dc1795cf4aca04af1c47b25fa4aab785daa0c6  fimawcode-windows-x64.exe
-ef2635d6f4105b7dadd15a0cb0ec0bf728bb5182b223ac762f7223eff0c49738  fimawcode-linux-x64
+7ae91e35bff396b3d2b7c375fdaba55368a7123f68882df7ea26aad8491c3ef1  fimawcode-3.18.58-win-x64.exe
+8deeac3dbfe2736e76c9d0bc15e25997cefc0d7b9d0d6ac210f2a4c1c4785c25  fimawcode-3.18.58-win-x64.exe.blockmap
+b8a8ef010ae16ce1a0857fca10c089440e16ae304cea717bd65680ab281d7677  latest.yml

@@ -1,8 +1,8 @@
-version: 3.18.57
+version: 3.18.58
 files:
-  - url: fimawcode-3.18.57-win-x64.exe
-    sha512: lwwFy0LJRgb3G7b/luXgu80YF+lbMkydOL0PfWMajfTfb1MvEjH1JpgWjkpKpIH2zdzElw55d/X+yM6inCwwgg==
-    size: 202625779
-path: fimawcode-3.18.57-win-x64.exe
-sha512: lwwFy0LJRgb3G7b/luXgu80YF+lbMkydOL0PfWMajfTfb1MvEjH1JpgWjkpKpIH2zdzElw55d/X+yM6inCwwgg==
-releaseDate: '2026-12-22T18:12:52.047Z'
+  - url: fimawcode-3.18.58-win-x64.exe
+    sha512: mOunfbXcpPOwt9sTRiMzsMliQx/c0AcH00Aooqaq1d7uzyPEaMkyqE9I3ctBenfYEqTJZibjIzV/PUOmWT8LGA==
+    size: 202646878
+path: fimawcode-3.18.58-win-x64.exe
+sha512: mOunfbXcpPOwt9sTRiMzsMliQx/c0AcH00Aooqaq1d7uzyPEaMkyqE9I3ctBenfYEqTJZibjIzV/PUOmWT8LGA==
+releaseDate: '2026-12-22T22:29:11.467Z'
