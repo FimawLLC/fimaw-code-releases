@@ -44,3 +44,20 @@ Official public distribution repository for **Fimaw Code Desktop** and **Fimaw C
 ---
 
 *Built and published by **Fimaw LLC** — [code.fimaw.com](https://code.fimaw.com).*
+
+---
+
+## Multi-Platform Packaging Matrix
+
+| OS | Formats Configured | Status |
+| --- | --- | --- |
+| **Windows (`x64`)** | `.exe` (NSIS) + `.blockmap` + `latest.yml` | **Live (`v4.0.3`)** |
+| **macOS (`arm64` & `x64`)** | `.dmg`, `.pkg`, `.zip` | Workflow ready (`fimawcode-release.yml`) — runs on `macos-latest` & `macos-15-intel` |
+| **Linux (`x64`)** | `.AppImage`, `.deb`, `.rpm`, `.pkg.tar.zst` (pacman), `.tar.gz`, `.tar.xz`, `install-desktop-linux.sh` | Workflow ready (`fimawcode-release.yml`) — runs on `ubuntu-latest` |
+| **CLI (`fimaw`) — Windows (`x64`)** | `fimawcode-windows-x64.exe` | **Live (`cli-v4.0.1`)** |
+| **CLI (`fimaw`) — Linux (`x64`)** | `fimawcode-linux-x64` (267.9 MiB, SHA-256: `ef2635d6f4105b7d…`) | **Live ([cli-v0.17.1-linux](https://github.com/FimawLLC/fimaw-code-releases/releases/tag/cli-v0.17.1-linux))** |
+
+### Linux Desktop Quick Install (auto-detects APT / DNF / Pacman / AppImage)
+```sh
+curl -fsSL https://github.com/FimawLLC/fimaw-code-releases/releases/download/v4.0.3/install-desktop-linux.sh | sh
+```
