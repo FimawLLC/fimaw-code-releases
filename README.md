@@ -1,30 +1,46 @@
-# Fimaw Code — Official Releases & Documentation
+# Fimaw Code — Official Releases
 
-Arabic-first desktop coding agent and standalone CLI built by **Fimaw LLC**.
+Official public distribution repository for **Fimaw Code Desktop** and **Fimaw Code CLI**.
 
-- Platform & account portal: https://code.fimaw.com
-- Direct downloads page: https://code.fimaw.com/download
-- Documentation & help center: https://code.fimaw.com/docs
-- Support & tracking: https://code.fimaw.com/support
+> Policy: Only the **latest stable release** for each product is retained on GitHub and on [code.fimaw.com/download](https://code.fimaw.com/download). Older releases are removed automatically when a new version ships.
 
 ---
 
-## Latest Releases
+## Latest Stable Releases
 
-### 1. Desktop Application — `v3.18.58` (Windows x64)
-| Artifact | Platform | Size | SHA-256 |
-| --- | --- | --- | --- |
-| `fimawcode-3.18.58-win-x64.exe` | Windows x64 (NSIS installer) | 193.3 MiB | `7ae91e35bff396b3d2b7c375fdaba55368a7123f68882df7ea26aad8491c3ef1` |
+| Product | Platform | Version | Size | Download |
+| --- | --- | --- | --- | --- |
+| **Fimaw Code Desktop** | Windows (`x64`) | **`v4.0.3`** | 193.2 MiB | [GitHub Release](https://github.com/FimawLLC/fimaw-code-releases/releases/tag/v4.0.3) · [Direct Mirror](https://code.fimaw.com/releases/fimawcode-4.0.3-win-x64.exe) |
+| **Fimaw Code CLI (`fimaw`)** | Windows (`x64`) | **`v4.0.1`** | 225.1 MiB | [GitHub Release](https://github.com/FimawLLC/fimaw-code-releases/releases/tag/cli-v4.0.1) · [Direct Mirror](https://code.fimaw.com/cli/fimawcode-windows-x64.exe) |
 
-- Direct platform download: https://code.fimaw.com/releases/fimawcode-3.18.58-win-x64.exe
-- Auto-updater feed: https://code.fimaw.com/desktop/latest.yml
-- **Highlights:** Hybrid WhatsApp multi-account linking (QR Linked Devices + Official Meta Cloud API Relay), WhatsApp Group collaboration (`/enable`, `@mention`/quoted routing, team allowlist & manager role controls).
-- **Signing status:** Early unsigned v1 Windows installer (`v3.18.58`). Always verify the `SHA-256` checksum before launching.
+---
 
-### 2. Standalone CLI — `cli-v0.17.1` (Windows x64 & Linux x64)
-| Artifact | Platform | Size | SHA-256 |
-| --- | --- | --- | --- |
-| `fimawcode-windows-x64.exe` | Windows x64 (SEA) | 226.7 MiB | `fd291d18caabbf8d6eaa4c39d6dc1795cf4aca04af1c47b25fa4aab785daa0c6` |
-| `fimawcode-linux-x64` | Linux x64 (SEA, GLIBC 2.34+) | 267.9 MiB | `ef2635d6f4105b7dadd15a0cb0ec0bf728bb5182b223ac762f7223eff0c49738` |
+## Desktop `v4.0.3` Highlights
 
-See [INSTALL.md](./INSTALL.md), [CHANGELOG.md](./CHANGELOG.md), and [CHECKSUMS.txt](./CHECKSUMS.txt).
+- **Sidebar `Home` button** placed right above **Coding** and **CoWork** to jump straight back to the default welcome screen.
+- **Refined dark-blue themes:** deeper Midnight Sapphire for **Coding** and brighter luminous Ocean Slate glass for **CoWork**.
+- **Welcome & Composer polish:** floating transparent official logo with soft radial blue glow (no dark square box), balanced vertical centering (zero clipping on 720p/768p displays), and a single frosted-blue glass border around the composer card.
+- **Strict per-mode isolation:** **Projects** and **Task list** are filtered separately for **Coding** vs **CoWork**.
+- **Live Fimaw Credits (FC):** single authoritative FC balance meter and updated quota-exhausted messaging across all 6 locales.
+- **Smooth auto-updater:** SHA-512 verified updates served with full `HTTP 206 Partial Content` range support from `code.fimaw.com`.
+
+### Desktop Checksums (SHA-256)
+- `fimawcode-4.0.3-win-x64.exe`: `94a8a23d9e07cbfa4a771142d207fd998c8b753a9a1883748fb884c037807951`
+- `fimawcode-4.0.3-win-x64.exe.blockmap`: `1caffa8215f74df2525bd4e4051245c886a6ac8ef384827c462397873ff14f80`
+
+---
+
+## CLI `v4.0.1` Checksum (SHA-256)
+- `fimawcode-windows-x64.exe`: `454bbcaa90ffa3bcd6dd8e2a2c4cdcb91cf974a9641909a49d6c5b6a0275090f`
+
+---
+
+## Feedback, Bug Reports & Support
+
+- **In-app:** Open **Help / Submit feedback** inside Fimaw Code Desktop — reports are saved to our console and automatically mirrored (with PII, emails, IPs, and tokens redacted) to [GitHub Issues](https://github.com/FimawLLC/fimaw-code-releases/issues).
+- **Direct:** [Open an issue](https://github.com/FimawLLC/fimaw-code-releases/issues) or visit [code.fimaw.com](https://code.fimaw.com).
+- **Security vulnerabilities:** Please report privately through the [contact form](https://code.fimaw.com/contact) (never post secrets or vulnerabilities publicly).
+
+---
+
+*Built and published by **Fimaw LLC** — [code.fimaw.com](https://code.fimaw.com).*
