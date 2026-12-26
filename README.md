@@ -10,12 +10,12 @@ Official public distribution repository for **Fimaw Code Desktop** and **Fimaw C
 
 | Product | Platform | Version | Size | Download |
 | --- | --- | --- | --- | --- |
-| **Fimaw Code Desktop** | Windows (`x64`) | **`v4.0.3`** | 193.2 MiB | [GitHub Release](https://github.com/FimawLLC/fimaw-code-releases/releases/tag/v4.0.3) · [Direct Mirror](https://code.fimaw.com/releases/fimawcode-4.0.3-win-x64.exe) |
+| **Fimaw Code Desktop** | Windows (`x64`) | **`v4.0.4`** | 193.2 MiB | [GitHub Release](https://github.com/FimawLLC/fimaw-code-releases/releases/tag/v4.0.4) · [Direct Mirror](https://code.fimaw.com/releases/fimawcode-4.0.4-win-x64.exe) |
 | **Fimaw Code CLI (`fimaw`)** | Windows (`x64`) | **`v4.0.1`** | 225.1 MiB | [GitHub Release](https://github.com/FimawLLC/fimaw-code-releases/releases/tag/cli-v4.0.1) · [Direct Mirror](https://code.fimaw.com/cli/fimawcode-windows-x64.exe) |
 
 ---
 
-## Desktop `v4.0.3` Highlights
+## Desktop `v4.0.4` Highlights
 
 - **Sidebar `Home` button** placed right above **Coding** and **CoWork** to jump straight back to the default welcome screen.
 - **Refined dark-blue themes:** deeper Midnight Sapphire for **Coding** and brighter luminous Ocean Slate glass for **CoWork**.
@@ -25,8 +25,8 @@ Official public distribution repository for **Fimaw Code Desktop** and **Fimaw C
 - **Smooth auto-updater:** SHA-512 verified updates served with full `HTTP 206 Partial Content` range support from `code.fimaw.com`.
 
 ### Desktop Checksums (SHA-256)
-- `fimawcode-4.0.3-win-x64.exe`: `94a8a23d9e07cbfa4a771142d207fd998c8b753a9a1883748fb884c037807951`
-- `fimawcode-4.0.3-win-x64.exe.blockmap`: `1caffa8215f74df2525bd4e4051245c886a6ac8ef384827c462397873ff14f80`
+- `fimawcode-4.0.4-win-x64.exe`: `94a8a23d9e07cbfa4a771142d207fd998c8b753a9a1883748fb884c037807951`
+- `fimawcode-4.0.4-win-x64.exe.blockmap`: `1caffa8215f74df2525bd4e4051245c886a6ac8ef384827c462397873ff14f80`
 
 ---
 
@@ -51,7 +51,7 @@ Official public distribution repository for **Fimaw Code Desktop** and **Fimaw C
 
 | OS | Formats Configured | Status |
 | --- | --- | --- |
-| **Windows (`x64`)** | `.exe` (NSIS) + `.blockmap` + `latest.yml` | **Live (`v4.0.3`)** |
+| **Windows (`x64`)** | `.exe` (NSIS) + `.blockmap` + `latest.yml` | **Live (`v4.0.4`)** |
 | **macOS (`arm64` & `x64`)** | `.dmg`, `.pkg`, `.zip` | Workflow ready (`fimawcode-release.yml`) — runs on `macos-latest` & `macos-15-intel` |
 | **Linux (`x64`)** | `.AppImage`, `.deb`, `.rpm`, `.pkg.tar.zst` (pacman), `.tar.gz`, `.tar.xz`, `install-desktop-linux.sh` | Workflow ready (`fimawcode-release.yml`) — runs on `ubuntu-latest` |
 | **CLI (`fimaw`) — Windows (`x64`)** | `fimawcode-windows-x64.exe` | **Live (`cli-v4.0.1`)** |
@@ -59,5 +59,5 @@ Official public distribution repository for **Fimaw Code Desktop** and **Fimaw C
 
 ### Linux Desktop Quick Install (auto-detects APT / DNF / Pacman / AppImage)
 ```sh
-curl -fsSL https://github.com/FimawLLC/fimaw-code-releases/releases/download/v4.0.3/install-desktop-linux.sh | sh
+curl -fsSL https://github.com/FimawLLC/fimaw-code-releases/releases/download/v4.0.4/install-desktop-linux.sh | sh
 ```
